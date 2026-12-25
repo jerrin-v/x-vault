@@ -24,9 +24,9 @@ The last 3 updates of each, pushed here, newest first.
 <!-- plugin-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Fri 25 Dec 2026, 11:29:12 PM UAE<br><sub>Fri 25 Dec 2026, 7:29:12 PM UTC</sub> | Move window at normal size, one window at a time, logo in line with the buttons | v1.0.58 | [`570ba23`](https://github.com/jerrin-v/x-vault/commit/570ba239817d3e7768952b11d610beffb75de4b3) |
 | Fri 25 Dec 2026, 2:35:20 PM UAE<br><sub>Fri 25 Dec 2026, 10:35:20 AM UTC</sub> | Folder lists and List view show a tree with lines, open at your folder | v1.0.55 | [`f8c0e87`](https://github.com/jerrin-v/x-vault/commit/f8c0e8755f3ac3aa679584609b6989c4e911d17a) |
 | Fri 25 Dec 2026, 2:06:33 PM UAE<br><sub>Fri 25 Dec 2026, 10:06:33 AM UTC</sub> | One slim scrollbar everywhere, inside the rounded corners | v1.0.54 | [`9dbb0ef`](https://github.com/jerrin-v/x-vault/commit/9dbb0ef176e92d727ddd1fa0287dca6c0e81d65d) |
-| Fri 25 Dec 2026, 1:00:33 PM UAE<br><sub>Fri 25 Dec 2026, 9:00:33 AM UTC</sub> | Dropdowns open on the chosen folder, highlighted, and the folder's name always shows | v1.0.53 | [`daf63e4`](https://github.com/jerrin-v/x-vault/commit/daf63e49c2dee350b1d251ac7b50c1373146df44) |
 <!-- plugin-updates:end -->
 
 ## Update it
