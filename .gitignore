@@ -1,0 +1,16 @@
+# The app is kept here only sealed (backup/). Its opened files and any key file never are.
+/index.html
+/src/
+/tests/
+/package.json
+/CLAUDE-APP.md
+/REPO-NOTES.md
+/_site/
+*key*.txt
+!keys/backup-recipient.txt
+*.xvt
+node_modules/
+__pycache__/
+.DS_Store
+*.csv
+*.xlsx
