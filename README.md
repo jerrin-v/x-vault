@@ -14,9 +14,9 @@ The last 3 updates of each, pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sat 26 Dec 2026, 10:22:14 AM UAE<br><sub>Sat 26 Dec 2026, 6:22:14 AM UTC</sub> | Loading card with each step while your vault opens | v1.1.58 | [`2d94abc`](https://github.com/jerrin-v/x-vault/commit/2d94abc4a6e5bec6422411e72fd246cbc81e751f) |
 | Sat 26 Dec 2026, 1:35:23 AM UAE<br><sub>Fri 25 Dec 2026, 9:35:23 PM UTC</sub> | Restore defaults is now inside Backup & Restore | v1.1.56 | [`07a7ef7`](https://github.com/jerrin-v/x-vault/commit/07a7ef768a81527b6449e05770cc5c6500f4afe7) |
 | Fri 25 Dec 2026, 2:35:20 PM UAE<br><sub>Fri 25 Dec 2026, 10:35:20 AM UTC</sub> | Folder lists on the phone show a tree with lines, open at your folder | v1.1.55 | [`f8c0e87`](https://github.com/jerrin-v/x-vault/commit/f8c0e8755f3ac3aa679584609b6989c4e911d17a) |
-| Fri 25 Dec 2026, 2:06:33 PM UAE<br><sub>Fri 25 Dec 2026, 10:06:33 AM UTC</sub> | One slim scrollbar everywhere, inside the rounded corners | v1.1.54 | [`9dbb0ef`](https://github.com/jerrin-v/x-vault/commit/9dbb0ef176e92d727ddd1fa0287dca6c0e81d65d) |
 <!-- latest-updates:end -->
 
 ### Plugin (browser extension)
