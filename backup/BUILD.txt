@@ -1,1 +1,1 @@
-app: X Vault v1.1.56 · packed 2026-12-25T21:35:23Z
+app: X Vault v1.1.58 · packed 2026-12-26T06:22:14Z

@@ -14,9 +14,9 @@ The last 3 updates of each, pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sat 26 Dec 2026, 1:35:23 AM UAE<br><sub>Fri 25 Dec 2026, 9:35:23 PM UTC</sub> | Restore defaults is now inside Backup & Restore | v1.1.56 | [`07a7ef7`](https://github.com/jerrin-v/x-vault/commit/07a7ef768a81527b6449e05770cc5c6500f4afe7) |
 | Fri 25 Dec 2026, 2:35:20 PM UAE<br><sub>Fri 25 Dec 2026, 10:35:20 AM UTC</sub> | Folder lists on the phone show a tree with lines, open at your folder | v1.1.55 | [`f8c0e87`](https://github.com/jerrin-v/x-vault/commit/f8c0e8755f3ac3aa679584609b6989c4e911d17a) |
 | Fri 25 Dec 2026, 2:06:33 PM UAE<br><sub>Fri 25 Dec 2026, 10:06:33 AM UTC</sub> | One slim scrollbar everywhere, inside the rounded corners | v1.1.54 | [`9dbb0ef`](https://github.com/jerrin-v/x-vault/commit/9dbb0ef176e92d727ddd1fa0287dca6c0e81d65d) |
-| Fri 25 Dec 2026, 12:50:15 PM UAE<br><sub>Fri 25 Dec 2026, 8:50:15 AM UTC</sub> | Device buttons and filter choices stay on one line and scroll sideways | v1.1.53 | [`d03c776`](https://github.com/jerrin-v/x-vault/commit/d03c77673e0eaaaf08d1de96d980f88d5eccddee) |
 <!-- latest-updates:end -->
 
 ### Plugin (browser extension)
@@ -24,9 +24,9 @@ The last 3 updates of each, pushed here, newest first.
 <!-- plugin-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sat 26 Dec 2026, 1:35:23 AM UAE<br><sub>Fri 25 Dec 2026, 9:35:23 PM UTC</sub> | Sign out is now in Profile, as on the website | v1.0.59 | [`07a7ef7`](https://github.com/jerrin-v/x-vault/commit/07a7ef768a81527b6449e05770cc5c6500f4afe7) |
 | Fri 25 Dec 2026, 11:29:12 PM UAE<br><sub>Fri 25 Dec 2026, 7:29:12 PM UTC</sub> | Move window at normal size, one window at a time, logo in line with the buttons | v1.0.58 | [`570ba23`](https://github.com/jerrin-v/x-vault/commit/570ba239817d3e7768952b11d610beffb75de4b3) |
 | Fri 25 Dec 2026, 2:35:20 PM UAE<br><sub>Fri 25 Dec 2026, 10:35:20 AM UTC</sub> | Folder lists and List view show a tree with lines, open at your folder | v1.0.55 | [`f8c0e87`](https://github.com/jerrin-v/x-vault/commit/f8c0e8755f3ac3aa679584609b6989c4e911d17a) |
-| Fri 25 Dec 2026, 2:06:33 PM UAE<br><sub>Fri 25 Dec 2026, 10:06:33 AM UTC</sub> | One slim scrollbar everywhere, inside the rounded corners | v1.0.54 | [`9dbb0ef`](https://github.com/jerrin-v/x-vault/commit/9dbb0ef176e92d727ddd1fa0287dca6c0e81d65d) |
 <!-- plugin-updates:end -->
 
 ## Update it
