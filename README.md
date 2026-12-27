@@ -14,9 +14,9 @@ The last 3 updates of each, pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sun 27 Dec 2026, 6:02:06 PM UAE<br><sub>Sun 27 Dec 2026, 2:02:06 PM UTC</sub> | New Cards page, sorting on every table column, one height for buttons and fields | v1.1.68 | [`b67e32f`](https://github.com/jerrin-v/x-vault/commit/b67e32f4094dc830faf7d8e7f8513351e538df48) |
 | Sat 26 Dec 2026, 12:10:02 PM UAE<br><sub>Sat 26 Dec 2026, 8:10:02 AM UTC</sub> | Newest visits come in at the top of History, commas in long numbers, long bookmark lists open at once on a phone | v1.1.60 | [`5a1eed8`](https://github.com/jerrin-v/x-vault/commit/5a1eed8275fc4a99f18bd88b39d9fa9f052824f2) |
 | Sat 26 Dec 2026, 10:22:14 AM UAE<br><sub>Sat 26 Dec 2026, 6:22:14 AM UTC</sub> | Loading card with each step while your vault opens | v1.1.58 | [`3716f19`](https://github.com/jerrin-v/x-vault/commit/3716f19d9ffb0cefb45896ded88db10a64f742c7) |
-| Sat 26 Dec 2026, 1:35:23 AM UAE<br><sub>Fri 25 Dec 2026, 9:35:23 PM UTC</sub> | Restore defaults is now inside Backup & Restore | v1.1.56 | [`333e59f`](https://github.com/jerrin-v/x-vault/commit/333e59f2947c9b4076bdc618adba4b7e09ba9ff8) |
 <!-- latest-updates:end -->
 
 ### Plugin (browser extension)
@@ -24,9 +24,9 @@ The last 3 updates of each, pushed here, newest first.
 <!-- plugin-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sun 27 Dec 2026, 6:02:06 PM UAE<br><sub>Sun 27 Dec 2026, 2:02:06 PM UTC</sub> | New Cards page, one height for buttons and fields, popups no longer close from outside clicks | v1.0.68 | [`b67e32f`](https://github.com/jerrin-v/x-vault/commit/b67e32f4094dc830faf7d8e7f8513351e538df48) |
 | Sat 26 Dec 2026, 12:10:02 PM UAE<br><sub>Sat 26 Dec 2026, 8:10:02 AM UTC</sub> | Newest visits at the top, commas in long numbers, bigger key button in low fields | v1.0.61 | [`5a1eed8`](https://github.com/jerrin-v/x-vault/commit/5a1eed8275fc4a99f18bd88b39d9fa9f052824f2) |
 | Sat 26 Dec 2026, 1:35:23 AM UAE<br><sub>Fri 25 Dec 2026, 9:35:23 PM UTC</sub> | Sign out is now in Profile, as on the website | v1.0.59 | [`333e59f`](https://github.com/jerrin-v/x-vault/commit/333e59f2947c9b4076bdc618adba4b7e09ba9ff8) |
-| Fri 25 Dec 2026, 11:29:12 PM UAE<br><sub>Fri 25 Dec 2026, 7:29:12 PM UTC</sub> | Move window at normal size, one window at a time, logo in line with the buttons | v1.0.58 | [`26e63d9`](https://github.com/jerrin-v/x-vault/commit/26e63d9f669fa7a3b602557140123653d8adba06) |
 <!-- plugin-updates:end -->
 
 ## Update it
