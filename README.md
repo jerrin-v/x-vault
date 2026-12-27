@@ -14,9 +14,9 @@ The last 3 updates of each, pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sun 27 Dec 2026, 10:52:39 PM UAE<br><sub>Sun 27 Dec 2026, 6:52:39 PM UTC</sub> | Folder on the first tab when adding a password, folder trees in every dropdown, clearer reminder titles | v1.1.70 | [`1259289`](https://github.com/jerrin-v/x-vault/commit/125928923f04f2b73d9cd056e8e336e5cb9b837b) |
 | Sun 27 Dec 2026, 6:02:06 PM UAE<br><sub>Sun 27 Dec 2026, 2:02:06 PM UTC</sub> | New Cards page, sorting on every table column, one height for buttons and fields | v1.1.68 | [`b67e32f`](https://github.com/jerrin-v/x-vault/commit/b67e32f4094dc830faf7d8e7f8513351e538df48) |
 | Sat 26 Dec 2026, 12:10:02 PM UAE<br><sub>Sat 26 Dec 2026, 8:10:02 AM UTC</sub> | Newest visits come in at the top of History, commas in long numbers, long bookmark lists open at once on a phone | v1.1.60 | [`5a1eed8`](https://github.com/jerrin-v/x-vault/commit/5a1eed8275fc4a99f18bd88b39d9fa9f052824f2) |
-| Sat 26 Dec 2026, 10:22:14 AM UAE<br><sub>Sat 26 Dec 2026, 6:22:14 AM UTC</sub> | Loading card with each step while your vault opens | v1.1.58 | [`3716f19`](https://github.com/jerrin-v/x-vault/commit/3716f19d9ffb0cefb45896ded88db10a64f742c7) |
 <!-- latest-updates:end -->
 
 ### Plugin (browser extension)
@@ -24,9 +24,9 @@ The last 3 updates of each, pushed here, newest first.
 <!-- plugin-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sun 27 Dec 2026, 10:52:39 PM UAE<br><sub>Sun 27 Dec 2026, 6:52:39 PM UTC</sub> | Save box works on pages that rebuild themselves, Folder on the first tab when adding a password | v1.0.69 | [`1259289`](https://github.com/jerrin-v/x-vault/commit/125928923f04f2b73d9cd056e8e336e5cb9b837b) |
 | Sun 27 Dec 2026, 6:02:06 PM UAE<br><sub>Sun 27 Dec 2026, 2:02:06 PM UTC</sub> | New Cards page, one height for buttons and fields, popups no longer close from outside clicks | v1.0.68 | [`b67e32f`](https://github.com/jerrin-v/x-vault/commit/b67e32f4094dc830faf7d8e7f8513351e538df48) |
 | Sat 26 Dec 2026, 12:10:02 PM UAE<br><sub>Sat 26 Dec 2026, 8:10:02 AM UTC</sub> | Newest visits at the top, commas in long numbers, bigger key button in low fields | v1.0.61 | [`5a1eed8`](https://github.com/jerrin-v/x-vault/commit/5a1eed8275fc4a99f18bd88b39d9fa9f052824f2) |
-| Sat 26 Dec 2026, 1:35:23 AM UAE<br><sub>Fri 25 Dec 2026, 9:35:23 PM UTC</sub> | Sign out is now in Profile, as on the website | v1.0.59 | [`333e59f`](https://github.com/jerrin-v/x-vault/commit/333e59f2947c9b4076bdc618adba4b7e09ba9ff8) |
 <!-- plugin-updates:end -->
 
 ## Update it
