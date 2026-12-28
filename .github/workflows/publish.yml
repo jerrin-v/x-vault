@@ -1,0 +1,71 @@
+# Publishes X Vault as a website on GitHub Pages: https://jerrin-v.github.io/x-vault/
+# The repo holds the app only sealed (backup/x-vault.tar.gz.age). This workflow opens it with the
+# SITE_BACKUP_KEY secret and publishes its index.html (the test build: sample data only, no sign-in yet).
+# The secret is never printed; without it nothing is published.
+# Runs after every push to main, and from Actions → "Publish site" → Run workflow.
+# The "Update log" workflow's own README commit never starts this one (it is made with the workflow token).
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check the secret
+        env:
+          SITE_BACKUP_KEY: ${{ secrets.SITE_BACKUP_KEY }}
+        run: |
+          if [ -z "$SITE_BACKUP_KEY" ]; then echo "::error::The SITE_BACKUP_KEY secret is missing. Nothing was published."; exit 1; fi
+
+      - name: Install age
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq age >/dev/null
+
+      - name: Open the sealed app
+        shell: bash
+        env:
+          SITE_BACKUP_KEY: ${{ secrets.SITE_BACKUP_KEY }}
+        run: |
+          umask 077
+          printf '%s\n' "$SITE_BACKUP_KEY" > "$RUNNER_TEMP/backup-key.txt"
+          mkdir -p "$RUNNER_TEMP/app"
+          age -d -i "$RUNNER_TEMP/backup-key.txt" backup/x-vault.tar.gz.age | tar -xz -C "$RUNNER_TEMP/app"
+          rm -f "$RUNNER_TEMP/backup-key.txt"
+          cat backup/BUILD.txt
+
+      - name: Build the page
+        run: |
+          ver=$(sed -n 's/.*X Vault v\([0-9.]*\).*/\1/p' backup/BUILD.txt)
+          grep -q "var VERSION = \"$ver\"" "$RUNNER_TEMP/app/index.html" || { echo "::error::site-build: the page is not version $ver"; exit 1; }
+          mkdir -p _site
+          cp "$RUNNER_TEMP/app/index.html" _site/index.html
+          printf 'User-agent: *\nDisallow: /\n' > _site/robots.txt
+          rm -rf "$RUNNER_TEMP/app"
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
