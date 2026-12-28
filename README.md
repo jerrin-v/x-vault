@@ -16,9 +16,9 @@ The last 3 updates of each, pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Mon 28 Dec 2026, 2:41:07 PM UAE<br><sub>Mon 28 Dec 2026, 10:41:07 AM UTC</sub> | a deeper orange on the Need attention card | v1.1.78 | [`566a528`](https://github.com/jerrin-v/x-vault/commit/566a528f1d6794bcf6776f3948173b07b7a8f2dc) |
 | Mon 28 Dec 2026, 1:33:24 PM UAE<br><sub>Mon 28 Dec 2026, 9:33:24 AM UTC</sub> | Portfolio colours in both themes, one hover everywhere, tables edge to edge | v1.1.77 | `33a133f` |
 | Mon 28 Dec 2026, 9:41:08 AM UAE<br><sub>Mon 28 Dec 2026, 5:41:08 AM UTC</sub> | Android app with updates from inside the app, locks at once after the auto-lock time | v1.1.71 | `feeba59` |
-| Sun 27 Dec 2026, 10:52:39 PM UAE<br><sub>Sun 27 Dec 2026, 6:52:39 PM UTC</sub> | Folder on the first tab when adding a password, folder trees in every dropdown, clearer reminder titles | v1.1.70 | `1259289` |
 <!-- latest-updates:end -->
 
 ### Plugin (browser extension)
@@ -26,9 +26,9 @@ The last 3 updates of each, pushed here, newest first.
 <!-- plugin-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Mon 28 Dec 2026, 2:41:07 PM UAE<br><sub>Mon 28 Dec 2026, 10:41:07 AM UTC</sub> | a deeper orange on the Need attention card | v1.0.73 | [`566a528`](https://github.com/jerrin-v/x-vault/commit/566a528f1d6794bcf6776f3948173b07b7a8f2dc) |
 | Mon 28 Dec 2026, 1:33:24 PM UAE<br><sub>Mon 28 Dec 2026, 9:33:24 AM UTC</sub> | Portfolio colours in both themes, history from the phone | v1.0.72 | `33a133f` |
 | Sun 27 Dec 2026, 10:52:39 PM UAE<br><sub>Sun 27 Dec 2026, 6:52:39 PM UTC</sub> | Save box works on pages that rebuild themselves, Folder on the first tab when adding a password | v1.0.69 | `1259289` |
-| Sun 27 Dec 2026, 6:02:06 PM UAE<br><sub>Sun 27 Dec 2026, 2:02:06 PM UTC</sub> | New Cards page, one height for buttons and fields, popups no longer close from outside clicks | v1.0.68 | `b67e32f` |
 <!-- plugin-updates:end -->
 
 ## Update it
