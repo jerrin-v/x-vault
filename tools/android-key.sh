@@ -29,8 +29,10 @@ sign)
   "$bt/zipalign" -f 4 "$3" "$t/aligned.apk"
   "$bt/apksigner" sign --ks "$t/key.p12" --ks-type PKCS12 --ks-key-alias xvault --ks-pass "file:$t/pw" --v2-signing-enabled true --v3-signing-enabled true --out "$4" "$t/aligned.apk"
   rm -f "$4.idsig"
-  got=$("$bt/apksigner" verify --print-certs "$4" | sed -n 's/^Signer #1 certificate SHA-256 digest: //p')
-  if [ "$got" != "$(cat "$cert")" ]; then rm -f "$4"; echo "Signed with another key than keys/android-cert.txt says." >&2; exit 1; fi
+  # "Signer #1 certificate SHA-256 digest: ..." or, from build-tools 37, "V3.0 Signer: certificate SHA-256 digest: ..."
+  "$bt/apksigner" verify --print-certs "$4" > "$t/certs"
+  got=$(sed -n 's/^.*Signer.* certificate SHA-256 digest: //p' "$t/certs" | sort -u)
+  if [ "$got" != "$(cat "$cert")" ]; then rm -f "$4"; echo "Signed with \"$got\", but keys/android-cert.txt says $(cat "$cert")." >&2; exit 1; fi
   chmod 644 "$4"; echo "Signed. Certificate: $got" ;;
 *) sed -n '2,11p' "$0"; exit 2 ;;
 esac
