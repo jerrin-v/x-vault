@@ -16,9 +16,9 @@ The last 3 updates of each, pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Mon 28 Dec 2026, 3:15:38 PM UAE<br><sub>Mon 28 Dec 2026, 11:15:38 AM UTC</sub> | A password page before the website and the Android app | v1.1.79 | [`f1aa5fb`](https://github.com/jerrin-v/x-vault/commit/f1aa5fb0887886ea4db81879e1d9c8de06be56a7) |
 | Mon 28 Dec 2026, 2:41:07 PM UAE<br><sub>Mon 28 Dec 2026, 10:41:07 AM UTC</sub> | a deeper orange on the Need attention card | v1.1.78 | [`9106bfc`](https://github.com/jerrin-v/x-vault/commit/9106bfc32a3554ddec8e1ea5b2b2df1508a759f3) |
 | Mon 28 Dec 2026, 1:33:24 PM UAE<br><sub>Mon 28 Dec 2026, 9:33:24 AM UTC</sub> | Portfolio colours in both themes, one hover everywhere, tables edge to edge | v1.1.77 | [`33a133f`](https://github.com/jerrin-v/x-vault/commit/33a133f60a4d29901be11cb7747bdaa00bd29005) |
-| Mon 28 Dec 2026, 9:41:08 AM UAE<br><sub>Mon 28 Dec 2026, 5:41:08 AM UTC</sub> | Android app with updates from inside the app, locks at once after the auto-lock time | v1.1.71 | [`feeba59`](https://github.com/jerrin-v/x-vault/commit/feeba59e852d6187e1a60936cce8cf4aafc2928b) |
 <!-- latest-updates:end -->
 
 ### Plugin (browser extension)
