@@ -16,9 +16,9 @@ The last 3 updates of each, pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Mon 28 Dec 2026, 4:36:34 PM UAE<br><sub>Mon 28 Dec 2026, 12:36:34 PM UTC</sub> | No outline on History tabs, the whole top menu fits, revoked devices in grey | v1.1.82 | [`0f362de`](https://github.com/jerrin-v/x-vault/commit/0f362de0aa2c5aa3d8515fd3334c7cea8e89b064) |
 | Mon 28 Dec 2026, 3:15:38 PM UAE<br><sub>Mon 28 Dec 2026, 11:15:38 AM UTC</sub> | A password page before the website and the Android app | v1.1.79 | [`f1aa5fb`](https://github.com/jerrin-v/x-vault/commit/f1aa5fb0887886ea4db81879e1d9c8de06be56a7) |
 | Mon 28 Dec 2026, 2:41:07 PM UAE<br><sub>Mon 28 Dec 2026, 10:41:07 AM UTC</sub> | a deeper orange on the Need attention card | v1.1.78 | [`9106bfc`](https://github.com/jerrin-v/x-vault/commit/9106bfc32a3554ddec8e1ea5b2b2df1508a759f3) |
-| Mon 28 Dec 2026, 1:33:24 PM UAE<br><sub>Mon 28 Dec 2026, 9:33:24 AM UTC</sub> | Portfolio colours in both themes, one hover everywhere, tables edge to edge | v1.1.77 | [`33a133f`](https://github.com/jerrin-v/x-vault/commit/33a133f60a4d29901be11cb7747bdaa00bd29005) |
 <!-- latest-updates:end -->
 
 ### Plugin (browser extension)
@@ -26,9 +26,9 @@ The last 3 updates of each, pushed here, newest first.
 <!-- plugin-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Mon 28 Dec 2026, 4:36:34 PM UAE<br><sub>Mon 28 Dec 2026, 12:36:34 PM UTC</sub> | Tabs answer to the mouse and fit in a narrow window | v1.0.74 | [`0f362de`](https://github.com/jerrin-v/x-vault/commit/0f362de0aa2c5aa3d8515fd3334c7cea8e89b064) |
 | Mon 28 Dec 2026, 2:41:07 PM UAE<br><sub>Mon 28 Dec 2026, 10:41:07 AM UTC</sub> | a deeper orange on the Need attention card | v1.0.73 | [`9106bfc`](https://github.com/jerrin-v/x-vault/commit/9106bfc32a3554ddec8e1ea5b2b2df1508a759f3) |
 | Mon 28 Dec 2026, 1:33:24 PM UAE<br><sub>Mon 28 Dec 2026, 9:33:24 AM UTC</sub> | Portfolio colours in both themes, history from the phone | v1.0.72 | [`33a133f`](https://github.com/jerrin-v/x-vault/commit/33a133f60a4d29901be11cb7747bdaa00bd29005) |
-| Sun 27 Dec 2026, 10:52:39 PM UAE<br><sub>Sun 27 Dec 2026, 6:52:39 PM UTC</sub> | Save box works on pages that rebuild themselves, Folder on the first tab when adding a password | v1.0.69 | [`1259289`](https://github.com/jerrin-v/x-vault/commit/125928923f04f2b73d9cd056e8e336e5cb9b837b) |
 <!-- plugin-updates:end -->
 
 ## Update it
