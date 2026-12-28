@@ -1,5 +1,6 @@
 # Builds the X Vault Android app from the sealed backup and adds it to this repo's Releases, where the app looks for updates.
 # Runs after every push to main; it builds only when the pushed version has no release yet.
+# The page inside the app is locked with the SITE_PASSWORD secret, so the public file shows no app code. Without the secret nothing is released.
 # Signing: the first run makes the signing key and seals it into keys/ (see tools/android-key.sh). Nothing secret is printed.
 name: Android app
 
@@ -67,6 +68,18 @@ jobs:
           age -d -i "$RUNNER_TEMP/backup-key.txt" backup/x-vault.tar.gz.age | tar -xz -C "$RUNNER_TEMP/app"
           grep -q "var VERSION = \"$VER\"" "$RUNNER_TEMP/app/index.html" || { echo "::error::The page is not version $VER"; exit 1; }
 
+      # from here on the app folder holds only the locked page
+      - name: Lock the page
+        if: steps.v.outputs.go
+        shell: bash
+        env:
+          SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}
+        run: |
+          set -euo pipefail; cd "$RUNNER_TEMP/app"
+          node src/gate/lock.mjs lock index.html "$RUNNER_TEMP/locked.html"
+          node src/gate/lock.mjs check "$RUNNER_TEMP/locked.html" index.html
+          mv "$RUNNER_TEMP/locked.html" index.html
+
       - uses: actions/setup-java@v5
         if: steps.v.outputs.go
         with:
@@ -86,7 +99,9 @@ jobs:
           cd "$RUNNER_TEMP/app/android"
           gradle --no-daemon -q :app:assembleRelease
           mv app/build/outputs/apk/release/app-release-unsigned.apk "$RUNNER_TEMP/unsigned.apk"
-          rm -rf "$RUNNER_TEMP/app"
+          mkdir "$RUNNER_TEMP/seen"; unzip -q "$RUNNER_TEMP/unsigned.apk" 'assets/*' -d "$RUNNER_TEMP/seen"
+          cmp "$RUNNER_TEMP/seen/assets/index.html" ../index.html || { echo "::error::The app does not hold the locked page"; exit 1; }
+          rm -rf "$RUNNER_TEMP/app" "$RUNNER_TEMP/seen"
 
       - name: Sign
         if: steps.v.outputs.go

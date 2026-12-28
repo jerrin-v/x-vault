@@ -1,7 +1,7 @@
 # Publishes X Vault as a website on GitHub Pages: https://jerrin-v.github.io/x-vault/
 # The repo holds the app only sealed (backup/x-vault.tar.gz.age). This workflow opens it with the
-# SITE_BACKUP_KEY secret and publishes its index.html (the test build: sample data only, no sign-in yet).
-# The secret is never printed; without it nothing is published.
+# SITE_BACKUP_KEY secret, locks the page with the SITE_PASSWORD secret and publishes only the locked page.
+# The secrets are never printed; without both of them nothing is published.
 # Runs after every push to main, and from Actions → "Publish site" → Run workflow.
 # The "Update log" workflow's own README commit never starts this one (it is made with the workflow token).
 name: Publish site
@@ -26,10 +26,12 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - name: Check the secret
+      - name: Check the secrets
         env:
           SITE_BACKUP_KEY: ${{ secrets.SITE_BACKUP_KEY }}
+          SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}
         run: |
+          if [ -z "$SITE_PASSWORD" ]; then echo "::error::The SITE_PASSWORD secret is missing. Nothing was published."; exit 1; fi
           if [ -z "$SITE_BACKUP_KEY" ]; then echo "::error::The SITE_BACKUP_KEY secret is missing. Nothing was published."; exit 1; fi
 
       - name: Install age
@@ -47,12 +49,15 @@ jobs:
           rm -f "$RUNNER_TEMP/backup-key.txt"
           cat backup/BUILD.txt
 
-      - name: Build the page
+      - name: Build the locked page
+        env:
+          SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}
         run: |
           ver=$(sed -n 's/.*X Vault v\([0-9.]*\).*/\1/p' backup/BUILD.txt)
           grep -q "var VERSION = \"$ver\"" "$RUNNER_TEMP/app/index.html" || { echo "::error::site-build: the page is not version $ver"; exit 1; }
           mkdir -p _site
-          cp "$RUNNER_TEMP/app/index.html" _site/index.html
+          node "$RUNNER_TEMP/app/src/gate/lock.mjs" lock "$RUNNER_TEMP/app/index.html" _site/index.html
+          node "$RUNNER_TEMP/app/src/gate/lock.mjs" check _site/index.html "$RUNNER_TEMP/app/index.html"
           printf 'User-agent: *\nDisallow: /\n' > _site/robots.txt
           rm -rf "$RUNNER_TEMP/app"
 
