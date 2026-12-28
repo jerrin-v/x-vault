@@ -16,9 +16,9 @@ The last 3 updates of each, pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Mon 28 Dec 2026, 1:33:24 PM UAE<br><sub>Mon 28 Dec 2026, 9:33:24 AM UTC</sub> | Portfolio colours in both themes, one hover everywhere, tables edge to edge | v1.1.77 | [`33a133f`](https://github.com/jerrin-v/x-vault/commit/33a133f60a4d29901be11cb7747bdaa00bd29005) |
 | Mon 28 Dec 2026, 9:41:08 AM UAE<br><sub>Mon 28 Dec 2026, 5:41:08 AM UTC</sub> | Android app with updates from inside the app, locks at once after the auto-lock time | v1.1.71 | [`feeba59`](https://github.com/jerrin-v/x-vault/commit/feeba59e852d6187e1a60936cce8cf4aafc2928b) |
 | Sun 27 Dec 2026, 10:52:39 PM UAE<br><sub>Sun 27 Dec 2026, 6:52:39 PM UTC</sub> | Folder on the first tab when adding a password, folder trees in every dropdown, clearer reminder titles | v1.1.70 | [`1259289`](https://github.com/jerrin-v/x-vault/commit/125928923f04f2b73d9cd056e8e336e5cb9b837b) |
-| Sun 27 Dec 2026, 6:02:06 PM UAE<br><sub>Sun 27 Dec 2026, 2:02:06 PM UTC</sub> | New Cards page, sorting on every table column, one height for buttons and fields | v1.1.68 | [`b67e32f`](https://github.com/jerrin-v/x-vault/commit/b67e32f4094dc830faf7d8e7f8513351e538df48) |
 <!-- latest-updates:end -->
 
 ### Plugin (browser extension)
@@ -26,9 +26,9 @@ The last 3 updates of each, pushed here, newest first.
 <!-- plugin-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Mon 28 Dec 2026, 1:33:24 PM UAE<br><sub>Mon 28 Dec 2026, 9:33:24 AM UTC</sub> | Portfolio colours in both themes, history from the phone | v1.0.72 | [`33a133f`](https://github.com/jerrin-v/x-vault/commit/33a133f60a4d29901be11cb7747bdaa00bd29005) |
 | Sun 27 Dec 2026, 10:52:39 PM UAE<br><sub>Sun 27 Dec 2026, 6:52:39 PM UTC</sub> | Save box works on pages that rebuild themselves, Folder on the first tab when adding a password | v1.0.69 | [`1259289`](https://github.com/jerrin-v/x-vault/commit/125928923f04f2b73d9cd056e8e336e5cb9b837b) |
 | Sun 27 Dec 2026, 6:02:06 PM UAE<br><sub>Sun 27 Dec 2026, 2:02:06 PM UTC</sub> | New Cards page, one height for buttons and fields, popups no longer close from outside clicks | v1.0.68 | [`b67e32f`](https://github.com/jerrin-v/x-vault/commit/b67e32f4094dc830faf7d8e7f8513351e538df48) |
-| Sat 26 Dec 2026, 12:10:02 PM UAE<br><sub>Sat 26 Dec 2026, 8:10:02 AM UTC</sub> | Newest visits at the top, commas in long numbers, bigger key button in low fields | v1.0.61 | [`5a1eed8`](https://github.com/jerrin-v/x-vault/commit/5a1eed8275fc4a99f18bd88b39d9fa9f052824f2) |
 <!-- plugin-updates:end -->
 
 ## Update it
