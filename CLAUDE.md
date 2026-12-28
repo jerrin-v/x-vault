@@ -31,6 +31,9 @@ with the README tables first, so neither is left behind.
    `Plugin vX.Y.Z: what changed`. If only the plugin changed, use that line as the first line.
 3. `python3 tools/update-log.py`, then commit `README.md` alone as "README: latest updates".
 4. Push both commits to `main`, check the Publish site and Update log runs, then open the website and read the version.
+5. The "Android app" run builds, signs, tests and releases the app of the same version by itself. Check that it ends well and that
+   Releases has `vX.Y.Z` with `X-Vault.apk`. A change to the app alone also raises the website version. Never replace or delete
+   `keys/android-signing.age` or `keys/android-cert.txt`: with another key, phones can no longer update.
 
 ## When Jerrin says "Pull"
 Puts the newest pushed plugin (never the website) into the Mac folder he names, on the Mac he is using.

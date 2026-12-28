@@ -2,6 +2,8 @@
 
 Website: **https://jerrin-v.github.io/x-vault/** (test build, sample data)
 
+Android app: **[download the newest version](https://github.com/jerrin-v/x-vault/releases/latest/download/X-Vault.apk)**. Later versions install from inside the app.
+
 X Vault keeps passwords, bookmarks and browsing history from every browser in one place, locked with the
 owner's own key. It is being built as a browser extension, a mobile app and a web portal.
 
@@ -37,10 +39,10 @@ The last 3 updates of each, pushed here, newest first.
 
 ## What's in this repo
 
-- `backup/` — the website and the plugin, sealed with [age](https://age-encryption.org), and the website version it holds.
+- `backup/` — the website, the Android app and the plugin, sealed with [age](https://age-encryption.org), and the website version it holds.
 - `keys/backup-recipient.txt` — the public key the backup is sealed with.
 - `tools/` — seals a new version and keeps the tables above up to date.
-- `.github/workflows/` — publish the website and update the tables after every push.
+- `.github/workflows/` — publish the website, build the Android app and update the tables after every push.
 
 **To open the backup, see [RESTORE.md](RESTORE.md).**
 

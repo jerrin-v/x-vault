@@ -16,6 +16,7 @@ case "$src/" in "$(pwd)/"*) echo "Open the backup outside this repo, not inside 
 ver=$(python3 -c 'import json, sys; print(json.load(open(sys.argv[1]))["version"])' "$src/package.json")
 mkdir -p backup
 tar -C "$src" --exclude=.git --exclude=node_modules --exclude=_site --exclude=__pycache__ \
-  --exclude=.DS_Store --exclude='*.xvt' -czf - . | age -R keys/backup-recipient.txt -o backup/x-vault.tar.gz.age
+  --exclude=.DS_Store --exclude=./android/app/build --exclude=./android/build --exclude=./android/.gradle \
+  --exclude=./android/app/src/main/assets/index.html --exclude='*.p12' --exclude='*.jks' --exclude='*.xvt' -czf - . | age -R keys/backup-recipient.txt -o backup/x-vault.tar.gz.age
 printf 'app: X Vault v%s · packed %s\n' "$ver" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > backup/BUILD.txt
 echo "sealed $src (v$ver) into backup/x-vault.tar.gz.age"

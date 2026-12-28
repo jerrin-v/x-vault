@@ -36,6 +36,12 @@ sh tools/pack.sh /path/to/x-vault-src
 
 Sealing needs only the public key in `keys/backup-recipient.txt`.
 
+## 5. The Android app
+
+`android/` in the opened backup is the app's project. The **Android app** workflow builds it and adds it to Releases. Its signing
+key is `keys/android-signing.age`, sealed like the backup and opened with the same private key. Keep that file: an app signed
+with another key can't update the one on a phone.
+
 ## Lost the key?
 
 The backup can't be opened without it, so keep a copy of the key file. With a readable copy of the app folder
