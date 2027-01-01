@@ -16,9 +16,9 @@ The last 3 updates of each, pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Fri 01 Jan 2027, 9:48:28 PM UAE<br><sub>Fri 01 Jan 2027, 5:48:28 PM UTC</sub> | one folder tree everywhere, even space in every box | v1.1.85 | [`c383ae1`](https://github.com/jerrin-v/x-vault/commit/c383ae133c1e099c9af556738aaf10af69e78c25) |
 | Fri 01 Jan 2027, 8:49:52 PM UAE<br><sub>Fri 01 Jan 2027, 4:49:52 PM UTC</sub> | sign-in and PIN fields easy to see on a computer, Settings always opens at Profile | v1.1.84 | [`4c79655`](https://github.com/jerrin-v/x-vault/commit/4c79655a4afdbfab21cbf8f33152872604df4333) |
 | Tue 29 Dec 2026, 5:06:34 PM UAE<br><sub>Tue 29 Dec 2026, 1:06:34 PM UTC</sub> | scroll bars stay inside the rounded corners | v1.1.83 | [`71fe740`](https://github.com/jerrin-v/x-vault/commit/71fe74026044b322225f9673c6cca8f94723cf32) |
-| Mon 28 Dec 2026, 4:36:34 PM UAE<br><sub>Mon 28 Dec 2026, 12:36:34 PM UTC</sub> | No outline on History tabs, the whole top menu fits, revoked devices in grey | v1.1.82 | [`0f6c26a`](https://github.com/jerrin-v/x-vault/commit/0f6c26a3e2f27d686b14349c3854317012f4d5e3) |
 <!-- latest-updates:end -->
 
 ### Plugin (browser extension)
@@ -26,9 +26,9 @@ The last 3 updates of each, pushed here, newest first.
 <!-- plugin-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Fri 01 Jan 2027, 9:48:28 PM UAE<br><sub>Fri 01 Jan 2027, 5:48:28 PM UTC</sub> | smaller titles, same folder tree as the website | v1.0.77 | [`c383ae1`](https://github.com/jerrin-v/x-vault/commit/c383ae133c1e099c9af556738aaf10af69e78c25) |
 | Fri 01 Jan 2027, 1:07:00 PM UAE<br><sub>Fri 01 Jan 2027, 9:07:00 AM UTC</sub> | clear messages when there is no connection | v1.0.76 | [`902d326`](https://github.com/jerrin-v/x-vault/commit/902d326ab9469532a1c887eed11868676594db03) |
 | Tue 29 Dec 2026, 5:06:34 PM UAE<br><sub>Tue 29 Dec 2026, 1:06:34 PM UTC</sub> | scroll bars stay inside the rounded corners | v1.0.75 | [`71fe740`](https://github.com/jerrin-v/x-vault/commit/71fe74026044b322225f9673c6cca8f94723cf32) |
-| Mon 28 Dec 2026, 4:36:34 PM UAE<br><sub>Mon 28 Dec 2026, 12:36:34 PM UTC</sub> | Tabs answer to the mouse and fit in a narrow window | v1.0.74 | [`0f6c26a`](https://github.com/jerrin-v/x-vault/commit/0f6c26a3e2f27d686b14349c3854317012f4d5e3) |
 <!-- plugin-updates:end -->
 
 ## Update it
