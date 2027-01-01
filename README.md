@@ -16,9 +16,9 @@ The last 3 updates of each, pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Fri 01 Jan 2027, 7:46:52 PM UAE<br><sub>Fri 01 Jan 2027, 3:46:52 PM UTC</sub> | Notes: every push also updates the plugin folder on the Mac | v1.1.83 | [`6adf566`](https://github.com/jerrin-v/x-vault/commit/6adf5669eeb3a8eefe2dc5b42d8a92f7af3cd341) |
 | Tue 29 Dec 2026, 5:06:34 PM UAE<br><sub>Tue 29 Dec 2026, 1:06:34 PM UTC</sub> | scroll bars stay inside the rounded corners | v1.1.83 | [`71fe740`](https://github.com/jerrin-v/x-vault/commit/71fe74026044b322225f9673c6cca8f94723cf32) |
 | Mon 28 Dec 2026, 4:36:34 PM UAE<br><sub>Mon 28 Dec 2026, 12:36:34 PM UTC</sub> | No outline on History tabs, the whole top menu fits, revoked devices in grey | v1.1.82 | [`0f6c26a`](https://github.com/jerrin-v/x-vault/commit/0f6c26a3e2f27d686b14349c3854317012f4d5e3) |
-| Mon 28 Dec 2026, 3:15:38 PM UAE<br><sub>Mon 28 Dec 2026, 11:15:38 AM UTC</sub> | A password page before the website and the Android app | v1.1.79 | [`e5677e8`](https://github.com/jerrin-v/x-vault/commit/e5677e873e3a974214a51ae806bbf64b3eb7b41b) |
 <!-- latest-updates:end -->
 
 ### Plugin (browser extension)
