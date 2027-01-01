@@ -26,9 +26,9 @@ The last 3 updates of each, pushed here, newest first.
 <!-- plugin-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Fri 01 Jan 2027, 1:07:00 PM UAE<br><sub>Fri 01 Jan 2027, 9:07:00 AM UTC</sub> | clear messages when there is no connection | v1.0.76 | [`902d326`](https://github.com/jerrin-v/x-vault/commit/902d326ab9469532a1c887eed11868676594db03) |
 | Tue 29 Dec 2026, 5:06:34 PM UAE<br><sub>Tue 29 Dec 2026, 1:06:34 PM UTC</sub> | scroll bars stay inside the rounded corners | v1.0.75 | [`71fe740`](https://github.com/jerrin-v/x-vault/commit/71fe74026044b322225f9673c6cca8f94723cf32) |
 | Mon 28 Dec 2026, 4:36:34 PM UAE<br><sub>Mon 28 Dec 2026, 12:36:34 PM UTC</sub> | Tabs answer to the mouse and fit in a narrow window | v1.0.74 | [`0f6c26a`](https://github.com/jerrin-v/x-vault/commit/0f6c26a3e2f27d686b14349c3854317012f4d5e3) |
-| Mon 28 Dec 2026, 2:41:07 PM UAE<br><sub>Mon 28 Dec 2026, 10:41:07 AM UTC</sub> | a deeper orange on the Need attention card | v1.0.73 | [`566a528`](https://github.com/jerrin-v/x-vault/commit/566a528f1d6794bcf6776f3948173b07b7a8f2dc) |
 <!-- plugin-updates:end -->
 
 ## Update it
