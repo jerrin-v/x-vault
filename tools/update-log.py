@@ -66,7 +66,7 @@ def fmt(d):  # Sat 14 Nov 2026, 9:05:07 AM
 rows, prows = [], []
 for line in git('log', '--first-parent', '-n', '60', '--format=%H%x09%cI%x09%s', ref).splitlines():
     sha, when, subject = line.split('\t', 2)
-    if subject.startswith(LOG_SUBJECT) or subject.startswith(DATA_SUBJECT) or subject.startswith("notes:"): continue
+    if subject.startswith(LOG_SUBJECT) or subject.startswith(DATA_SUBJECT) or subject.lower().startswith("notes:"): continue
     # 12 Dec 2026: only pushes that carry a new sealed app are versions; README or tool fixes are left out
     if 'backup/x-vault.tar.gz.age' not in git('diff-tree', '--root', '--no-commit-id', '--name-only', '-r', sha).split('\n'): continue
     when = datetime.datetime.fromisoformat(when)
