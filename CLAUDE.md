@@ -34,6 +34,8 @@ with the README tables first, so neither is left behind.
 5. The "Android app" run builds, signs, tests and releases the app of the same version by itself. Check that it ends well and that
    Releases has `vX.Y.Z` with `X-Vault.apk`. A change to the app alone also raises the website version. Never replace or delete
    `keys/android-signing.age` or `keys/android-cert.txt`: with another key, phones can no longer update.
+6. If the plugin changed, also put it in the plugin folder on the Mac this chat is linked to, without waiting for "Pull" (his rule, 1 Jan 2027).
+   Move the old one to `Archive` first, compare the files, and tell him to reload it. The folders are in the sealed notes. Say so if no Mac is reachable.
 
 ## When Jerrin says "Pull"
 Puts the newest pushed plugin (never the website) into the Mac folder he names, on the Mac he is using.
